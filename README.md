@@ -1,4 +1,4 @@
-<img src="assets/header-v2.svg" width="100%" alt="Amr Khallaf, web developer and tester in Riyadh" />
+<img src="assets/header-v2.svg" width="100%" alt="Amr Khallaf, Web developer and Tester in Riyadh" />
 
 <p align="center">
   <img src="assets/typing.svg" alt="Stores and ordering sites. Company sites with request forms. Dashboards for small businesses. Bilingual sites, Arabic first." />
@@ -12,7 +12,7 @@
 
 I build sites and web apps in **React, Next.js and TypeScript**, with Python where it fits, in Arabic and English. I also test them: I check what I build the way your customers will use it, on real phone widths and in both languages.
 
-<p dir="rtl" align="right">أنا عمرو خلاف، مطوّر ومختبِر ويب في الرياض. أبني مواقع وتطبيقات ويب بالعربي والإنجليزي، وأختبرها زي ما عملاءك هيستخدموها.</p>
+<p dir="rtl" align="right">أنا مهندس عمرو خلاف، مطوّر ويب في الرياض. أبني مواقع وتطبيقات ويب بالعربي والإنجليزي، وأختبرها زي ما عملاءك هيستخدموها.</p>
 
 ## What I work with
 
