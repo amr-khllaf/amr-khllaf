@@ -153,7 +153,7 @@ Front-End Diploma, Route Academy (2023) · Coding and Programming Fundamentals, 
 ## Let's talk
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amr-khallaf-28230b2a4/"><img src="https://img.shields.io/badge/LinkedIn-Amr%20Khllaf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Amr Khllaf" /></a>
+  <a href="https://www.linkedin.com/in/amr-khllaf-28230b2a4/"><img src="https://img.shields.io/badge/LinkedIn-Amr%20Khllaf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Amr Khllaf" /></a>
   <a href="mailto:amr.a.khllaf@gmail.com"><img src="https://img.shields.io/badge/Email-amr.a.khllaf%40gmail.com-0e7c86?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: amr.a.khllaf@gmail.com" /></a>
 </p>
 
