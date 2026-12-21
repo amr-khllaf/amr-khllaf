@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7c86,100:07182b&height=210&section=header&text=Amr%20Khallaf&fontColor=ffffff&fontSize=58&fontAlignY=36&desc=Web%20developer%20%26%20tester%20%C2%B7%20Riyadh&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Amr Khallaf, web developer and tester in Riyadh" />
+<img src="assets/header.svg" width="100%" alt="Amr Khallaf, web developer and tester in Riyadh" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=600&size=21&pause=1400&color=0E7C86&center=true&vCenter=true&width=620&lines=Stores+and+ordering+sites;Company+sites+with+request+forms;Dashboards+for+small+businesses;Bilingual+sites%2C+Arabic+first" alt="Stores and ordering sites. Company sites with request forms. Dashboards for small businesses. Bilingual sites, Arabic first." />
+  <img src="assets/typing.svg" alt="Stores and ordering sites. Company sites with request forms. Dashboards for small businesses. Bilingual sites, Arabic first." />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 I build sites and web apps in **React, Next.js and TypeScript**, with Python where it fits, in Arabic and English. I also test them: I check what I build the way your customers will use it, on real phone widths and in both languages.
 
-> أنا عمرو خلاف، مطوّر ومختبِر ويب في الرياض. أبني مواقع وتطبيقات ويب بالعربي والإنجليزي، وأختبرها زي ما عملاءك هيستخدموها.
+<p dir="rtl" align="right">أنا عمرو خلاف، مطوّر ومختبِر ويب في الرياض. أبني مواقع وتطبيقات ويب بالعربي والإنجليزي، وأختبرها زي ما عملاءك هيستخدموها.</p>
 
 ## What I work with
 
@@ -102,4 +102,10 @@ I build sites and web apps in **React, Next.js and TypeScript**, with Python whe
 - **Tested before it ships.** Unit tests for the logic, and browser checks at every width, in both languages and both themes.
 - **Honest demos.** Sample data is labelled as sample data, and test-mode payments stay in test mode.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07182b,100:0e7c86&height=110&section=footer" width="100%" alt="" />
+## Let's talk
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/amr-khallaf-28230b2a4/"><img src="https://img.shields.io/badge/LinkedIn-Amr%20Khallaf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Amr Khallaf" /></a>
+</p>
+
+<img src="assets/footer.svg" width="100%" alt="" />
