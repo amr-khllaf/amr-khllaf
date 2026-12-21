@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Amr Khallaf, web developer and tester in Riyadh" />
+<img src="assets/header-v2.svg" width="100%" alt="Amr Khallaf, web developer and tester in Riyadh" />
 
 <p align="center">
   <img src="assets/typing.svg" alt="Stores and ordering sites. Company sites with request forms. Dashboards for small businesses. Bilingual sites, Arabic first." />
