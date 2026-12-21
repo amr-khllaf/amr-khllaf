@@ -140,9 +140,6 @@ I design, build and maintain applications of every kind, from a first landing pa
 | [Al-Irtiqa Elevators](https://amr-khllaf.github.io/elevator-company-demo/) | Elevator company site with a risk calculator, request tracking and a spare-parts catalog | Next.js · TypeScript · Vitest |
 | [Fursa](https://amr-khllaf.github.io/cooperative-training-demo/) | Co-op training platform for students, companies, supervisors and admins | Next.js · TypeScript |
 | [Dar Al-Sajjad](https://amr-khllaf.github.io/dar-naseej/) | Carpet store with size and colour pricing and a room-fit visualizer | Next.js · TypeScript |
-| [Sama Lifts](https://amr-khllaf.github.io/sama-lifts/) | Elevator company site with QR fault reporting and a live board | React · Recharts |
-| [Dar Al-Nawl](https://amr-khllaf.github.io/dar-alnawl-store/) | Rug store with test-mode checkout and an admin dashboard | React · Recharts |
-| [Masar](https://amr-khllaf.github.io/masar-coop-training/) | Co-op training platform with explained match scores | React · Recharts |
 | [Fresh Cart](https://amr-khllaf.github.io/Fresh-Cart-Ecommerce/) | React storefront with filtering, cart and REST APIs | React · React Query · Tailwind |
 | [Kids Daily](https://amr-khllaf.github.io/Kids-Daily/) | Mobile-first educational web interface | HTML · CSS · Bootstrap |
 
